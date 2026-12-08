@@ -168,9 +168,6 @@ Flags relevant to the resource-aware extensions:
 - **Threshold coupling.** The leader-eligibility thresholds (`batteryThreshold`/`cpuThreshold`) and coterie-stability thresholds (`batteryStableThresholdPct`/`cpuLoadStableThresholdPct`) are independent parameters. Unifying them into a single resource-availability policy is planned.
 - **Leader reuse at high coterie-to-device ratios.** Hysteresis or round-robin balancing among eligible leaders could give devices time to recharge and improve the healthy-share metric.
 
-## Citation
-
-If you use this work, please cite the RA-CoMesh paper and the original CoMesh paper:
 
 ```
 Debjani Ghosh, Saloni Vishvkarma, Mukul Dabas,
